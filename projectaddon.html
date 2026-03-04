@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Japanese</title>
+    <style>
+      body {
+        background: linear-gradient(
+          to right,
+          #f78ca0 0%,
+          #f9748f 19%,
+          #fd868c 60%,
+          #fe9a8b 100%
+        );
+
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+          "Lucida Sans", Arial, sans-serif;
+      }
+      h1 {
+        text-align: center;
+        text-decoration: underline;
+      }
+      h2 {
+        text-align: center;
+        text-decoration: dotted;
+      }
+      img {
+        width: 100%;
+      }
+      p {
+        line-height: 20px;
+      }
+      button {
+        font-size: larger;
+        display: block;
+        margin: 0 auto;
+        padding: 7px 10px;
+        border: 1px solid palevioletred;
+        border-radius: 5px;
+        transition: all 150ms ease-in-out;
+      }
+      button:hover {
+        color: #fff;
+        background-color: palevioletred;
+        border-color: black;
+        cursor: pointer;
+      }
+      .contact {
+        text-decoration: none;
+      }
+      footer {
+        font-family: Arial, Helvetica, sans-serif;
+        max-width: 300px;
+        text-align: center;
+        padding: 5px;
+        margin: 30px auto;
+        background-color: rgba(225, 225, 225, 0.6);
+        border-radius: 5px;
+      }
+      .theme-button {
+        box-shadow: none;
+        color: palevioletred;
+        background: #000;
+        border-color: #fff;
+        margin: 10px auto;
+        transition: all 250ms ease-in-out;
+      }
+      .theme-button:hover {
+        color: #000;
+      }
+      .dark {
+        background: linear-gradient(
+          rgb(21, 13, 107) 1.1%,
+          rgb(188, 16, 80) 130.5%
+        );
+      }
+      .dark .container {
+        background-color: rgba(225, 225, 225, 0.2);
+        color: #fff;
+      }
+      .dark a {
+        color: palevioletred;
+      }
+      .dark footer {
+        color: #fff;
+      }
+      .container {
+        margin: 0 auto;
+        max-width: 700px;
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 10px;
+      }
+      .intro-pic-kyoto {
+        border-radius: 7px;
+        transition: transform 200ms ease-in-out, filter 1000ms ease-in-out;
+      }
+      .intro-pic-kyoto:hover {
+        filter: grayscale(1);
+        transform: scale(1.2);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-gap: 15px;
+        padding: 5px;
+      }
+      .grid img {
+        width: 100%;
+        border-radius: 7px;
+        transition: all 170ms ease-out;
+      }
+      .grid img:hover {
+        transform: scale(1.8);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme-button">Change theme</button>
+    <div class="container">
+      <h1>Japanese</h1>
+      <h2>🌸Learning the language means exploring the culture🌸</h2>
+
+      <a href="https://en.wikipedia.org/wiki/Kyoto" target="_blank">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/082/336/original/japanese_3_kyoto.jpe?1684321766"
+          alt="kyoto"
+          class="intro-pic-kyoto"
+      /></a>
+      <div class="grid">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/082/353/original/japanese-gang-yakuza-full-body-tattoo-meanings-60.jpg?1684335384"
+          alt="tattoed-yakuza-woman"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/082/358/original/veganjafood.jpe?1684337189"
+          alt="vegan-japenese-dish"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/082/351/original/cute_jwords.jpg?1684335341"
+          alt="hiragana-with-anime"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/082/355/original/kimiko.jpg?1684336934"
+          alt="kimono-girl"
+        />
+      </div>
+
+      <p>
+        <strong>Japanese</strong> (日本語, Nihongo, [ɲihoŋɡo]) is spoken as a
+        native language by about 128 million people, primarily Japanese people
+        and primarily in Japan, the only country where it is the national
+        language. Japanese belongs to the Japonic or Japanese-Ryukyuan language
+        family. There have been many attempts to group the Japonic languages
+        with other families such as the Ainu, Austroasiatic, Koreanic, and the
+        now-discredited Altaic, but none of these proposals has gained
+        widespread acceptance.<br />Read more on
+        <a
+          href="https://en.wikipedia.org/wiki/Japanese_language#:~:text=Japanese%20%28%E6%97%A5%E6%9C%AC%E8%AA%9E%2C%20Nihongo%20%5B%C9%B2iho%C5%8B%C9%A1o%5D%20%28%20listen%29%29%20is%20an,to%20other%20languages%20such%20as%20Korean%20is%20unclear."
+          target="_blank"
+          >Wikipedia🌸</a
+        >
+      </p>
+      <button class="contact">Start today</button>
+    </div>
+    <footer>🌸 Coded by Julia Rebecca🌸</footer>
+    <script>
+      function changeTheme() {
+        let body = document.querySelector("body");
+        body.classList.toggle("dark");
+      }
+      function infoContact() {
+        let name = prompt("ありがとう Nice to meet you! Whats your name?");
+        let interest = prompt(
+          "Are you ready to take dive into japanese culture? Leave your email here to get in contact with your local Sensei 🏯"
+        );
+        name === name.toLowerCase().trim();
+        let h1 = document.querySelector("h1");
+        if (interest === "no" || interest === "i dont") {
+          alert("Alright " + name + "! Have a pleasant day 🌸");
+        } else {
+          h1.innerHTML =
+            "<i>またね " +
+            name +
+            ", we'll be in touch soon.<br>Have a nice day🌸</i>";
+        }
+      }
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+      let startButton = document.querySelector(".contact");
+      startButton.addEventListener("click", infoContact);
+    </script>
+  </body>
+</html>
